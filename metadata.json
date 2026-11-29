@@ -1,0 +1,6 @@
+{
+  "name": "PitchPing — eFootball Network Stability Monitor",
+  "description": "Real-time ping, jitter, packet loss, and 5-bar eFootball connection stability monitor with Android PWA install support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
